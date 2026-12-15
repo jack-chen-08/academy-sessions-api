@@ -63,7 +63,7 @@
 ## 3. 复跑命令（审阅方三步即可）
 
 ```bash
-git clone <本仓地址> && cd 1898-academy-sessions
+git clone <本仓地址> && cd academy-sessions-api
 pip install -r requirements.txt
 pytest -q                              # 期望 17 passed
 python scripts/demo_offline.py         # 期望五段演练全绿，末行打印活动模块调用次数
